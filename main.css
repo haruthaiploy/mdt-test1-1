@@ -1,0 +1,44 @@
+/*คำสั่งตัวอักษรall*/
+	body {
+		font-family:  Garamond, 'Times New Roman', Times, serif ;
+		background: #f8ffcf;
+		color: #c21b1b;
+		line-height: 1.8;
+        margin-top: 10px;
+        font-size: 25px;
+        text-align: left; /*ไห้ ขค. เขียนจาก ซ ไปชวา*/
+	}
+	/* ปุ่ม */
+	input[type="submit"],
+	input[type="reset"] 
+	{
+  		padding: 10px 20px;
+  		font-size: 20px;
+  		border-radius: 50px;
+  		border: none;
+  		background: #ffabed; 
+  		color: #e4ff49;
+	}
+	/* กำหนดขนาดกล่องฟอร์ม */
+	form 
+	{
+ 		 width: 350%;
+ 		 max-width: 400px;
+	}
+	/* ให้่คำกสั่งใส่สีกับกล่องฟอร์ม */
+	fieldset 
+	{
+  		border: none;
+  		background: #c6ffb8;
+  		padding: 25px;
+  		border-radius: 15px; 
+  		box-shadow: 0 20px 18px rgba(0,0,0,0.08); /*ขนาดเงา*/
+	}
+	/* หัวข้อข้างบน */
+	legend
+	{
+  		font-size: 25px;
+  		font-weight: bold;
+  		color: #ff3fac;
+ 		 margin-bottom: 15px;
+	}
